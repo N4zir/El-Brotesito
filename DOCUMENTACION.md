@@ -35,6 +35,9 @@ No hay dependencias de npm, paquetes ni servidor: basta con abrir `index.html` e
 | `Documento_Proyecto_El_Brotesito.docx` | Documento de proyecto (contexto de negocio). |
 | `Organización Urgente de Empresa.txt` | Reunión de requerimientos y reglas de negocio. |
 | `DOCUMENTACION.md` | Este archivo. |
+| `.gitignore` | Excluye del repositorio los documentos de trabajo locales (`*.docx`, `*.txt`). |
+
+> Los dos documentos de contexto de negocio (`Documento_Proyecto_El_Brotesito.docx` y `Organización Urgente de Empresa.txt`) permanecen en la carpeta local pero **no se versionan**: están declarados en `.gitignore`. El repositorio remoto contiene únicamente el código de la web y esta documentación.
 
 ---
 
